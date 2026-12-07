@@ -63,3 +63,16 @@ ok, detail = p.verify()  # 两仪守衡复核
 
 - **保存价值**：两仪是最小的「完备二分」可验证样本——判定、翻转、守衡三条法度全部可断言；划分不重不漏是分类、路由、A/B 类系统的不变量原型。
 - **利用方案**：与同谱仓互补——taiji（太极·守衡序列） upstream，hetu（河图·图谱）下游可复用二分判定做节点分类；guinie（圭臬·质量门禁）可把「不重不漏」作门禁断言接入。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
